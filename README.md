@@ -1,6 +1,6 @@
 # Trading Bot
 
-A modern trading bot application with a Next.js frontend, FastAPI backend, and MongoDB database.
+Bot which will help to fetch the data. A modern trading bot application with a Next.js frontend, FastAPI backend, and MongoDB database.
 
 ## Architecture
 
